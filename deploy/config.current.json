@@ -1,0 +1,11 @@
+{
+  "database": {
+    "host": "127.0.0.1",
+    "port": 5432,
+    "user": "artex",
+    "password": "ArtexP39600xK9m",
+    "dbname": "artex",
+    "sslmode": "disable"
+  },
+  "skill_dir": "/opt/artex/skills"
+}
